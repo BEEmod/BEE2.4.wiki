@@ -1,6 +1,6 @@
 #List of Items
 
-+ Faith Plate
++ [Faith Plate](https://github.com/BenVlodgi/BEE2.4/wiki/Faith-Plate)
 + Weighted Cube
 + Companion Cube
 + Reflection Cube
