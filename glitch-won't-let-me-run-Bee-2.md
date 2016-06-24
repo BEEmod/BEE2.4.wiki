@@ -1,0 +1,2 @@
+<h1>help!</h1>
+<p>when I run bee 2 it says that a file (with no path???) called BEE2.pyw has a problem on line 102 and I tried debugging my first error and it worked but I can't find the path of this file</p>
