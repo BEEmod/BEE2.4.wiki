@@ -1,4 +1,4 @@
-### ### simplification on how to install BEE2.4 for Aperture Tag
+### simplification on how to install BEE2.4 for Aperture Tag
 
 tested with Windows 10 64bit as updated November 2016
 
@@ -72,4 +72,4 @@ http://store.steampowered.com/app/280740/
 
 ***
 
-please contribute to make this instructions clear and more acurate
+please contribute to make this instructions clear and more accurate
