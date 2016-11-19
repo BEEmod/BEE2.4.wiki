@@ -1,12 +1,8 @@
-### simplification on how to install BEE2.4 for Aperture Tag
+### simplification on how to install BEE2.4 
 
 tested with Windows 10 64bit as updated November 2016
 
 if reading after version2.4pr22 please adjust filenames
-
-	just in case, oddly, someone does not know Aperture Tag
-	it is Portal2 with the portal gun replaced by a gel paint gun
-	https://en.wikipedia.org/wiki/Aperture_Tag
 
 FOR INSTALLATION START READING AT
 
@@ -42,7 +38,7 @@ Next step will be to run the 'bee2.exe' executable at C:\BEE2\bin\
 	But wait, look first this video at https://www.youtube.com/watch?v=ypJaV3FF_tg&t=22s
 	There you can visualize HOW TO USE BEE
 
-	1st point it to the \[Steam folder]\steamapps\common\Aperture Tag\portal.exe
+	1st point it to the \[Steam folder]\steamapps\common\Portal 2\portal.exe
 	2nd let all the Loading green bars end
 	3rd only then you have a new option at the File menu to export, do it
 	It's done, next time Aperture Tag opens the items you had at BEE2 will be there
@@ -62,14 +58,10 @@ https://github.com/BenVlodgi/BEE2.4#dependencies
 Its Python 2.7 and pip command is done inside a MS-DOS/console Windows
 
 ***
-
 more reading
 in game simpler Portal 2 editor PeTI plus
 http://steamcommunity.com/sharedfiles/filedetails/?id=163045846
-
-and Aperture Tag
-http://store.steampowered.com/app/280740/
-
 ***
-
 please contribute to make this instructions clear and more accurate
+
+> please make BEE2 compatible with Aperture Tag keeping the paint gun fizzlers
