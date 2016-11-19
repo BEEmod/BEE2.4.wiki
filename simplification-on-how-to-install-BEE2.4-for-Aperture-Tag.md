@@ -37,7 +37,7 @@ Extract folder inside BEE2.4.0pr22_packages.zip in the root BEE2 folder
 
 	not C:\BEE2\packages\packages
 
-Next step will be to run the 'bee2.exe' executable in the bin/ subdirectory.
+Next step will be to run the 'bee2.exe' executable at C:\BEE2\bin\
 
 	But wait, look first this video at https://www.youtube.com/watch?v=ypJaV3FF_tg&t=22s
 	There you can visualize HOW TO USE BEE
