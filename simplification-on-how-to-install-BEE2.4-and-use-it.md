@@ -64,4 +64,4 @@ http://steamcommunity.com/sharedfiles/filedetails/?id=163045846
 ***
 please contribute to make this instructions clear and more accurate
 
-> please make BEE2 compatible with Aperture Tag keeping the paint gun fizzlers
+
