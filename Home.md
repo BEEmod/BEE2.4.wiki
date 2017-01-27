@@ -9,4 +9,4 @@ BEE2.4 was created by BenVlodgi. See [[Developers and Contributors]] for a full 
 Tutorials
 
 - [[How to Install BEE2.4]]
-- [[Use BEE2.4 with Aperture Tag]|Aperture Tag]]
+- [[Use BEE2.4 with Aperture Tag|Aperture Tag]]
