@@ -1,4 +1,4 @@
-This is a game supported by BEE2.4.
+This game is supported by BEE2.4.
 
 ## Voice Packs Supported
 
