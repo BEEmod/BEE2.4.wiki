@@ -11,7 +11,7 @@ Official install instructions can be found [here](https://github.com/BenVlodgi/B
 5. Double-click on the extracted folder (*not* the zip).
 6. Copy the `packages` folder from `BEE2.4.0_(version)_packages` to `BEE2.4_(version)_win`.
 7. In `BEE2.4_(version)_win`, open the `bin` folder. Find and run `BEE2.exe`. If an anti-virus program warns you that it may be harmful to your computer, choose to run anyway.
-8. Choose the location of the executable for Portal 2 or Aperture Tag. This is located in `Program Files\Steam\steamapps\common\(game) for 32-bit systems`, or `(Program Files (x86)\Steam\steamapps\common\(game) for 64-bit systems)` by default. Other games can be used, but are not supported.
+8. Choose the location of the executable for Portal 2, Aperture Tag, or Thinking with Time Machine This is located in `Program Files\Steam\steamapps\common\(game)\portal2.exe for 32-bit systems`, or `(Program Files (x86)\Steam\steamapps\common\(game)\portal2.exe for 64-bit systems)` by default. Other games can be used, but are not supported.
 
 ## Mac
 
