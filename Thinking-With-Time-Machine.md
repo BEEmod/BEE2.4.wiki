@@ -1,4 +1,4 @@
-BEE2.4 supports Thinking with Time Machine (also known as TwTM) aswell. Most Portal 2 mods can support BEE2.4, but Portal Stories: Mel can't as it has no level editor.
+BEE2.4 supports Thinking with Time Machine (also known as TwTM) aswell. Most Portal 2 mods can support BEE2.4, but Portal Stories: Mel can't as it has no level editor for custom levels to be made.
 
 ## Adding TwTM
 
