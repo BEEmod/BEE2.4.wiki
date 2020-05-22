@@ -11,7 +11,7 @@
 ### Required programs:
 - Python 3.4+
 - Git (optional)
-> TODO: does user need to install VS build tools 14?
+- Visual Studio 2019-2020 (optional, necessary for compiling)
 
 ## Installing:
 
@@ -29,8 +29,13 @@
 
 `cd /Users/[USERNAME]/srctools`
 
+If you installed Visual Studio, you can run this directly to install srctools:
+
 `python3 setup.py install`
 
+If you did not install Visual Studio, you will have to make a slight modification to setup.py
+
+> Todo: add section on modifying setup.py
 ***
 
 ### compile the postcompiler
