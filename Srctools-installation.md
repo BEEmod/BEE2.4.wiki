@@ -1,4 +1,3 @@
-# THIS PAGE IS INCOMPLETE
 ## Srctools Installation
 *This installation is targeted towards Python 3.4+*
 
@@ -35,7 +34,22 @@ If you installed Visual Studio, you can run this directly to install srctools:
 
 If you did not install Visual Studio, you will have to make a slight modification to setup.py
 
-> Todo: add section on modifying setup.py
+Remove lines 35-46 of setup.py (the ext_modules section)
+> Remove the following lines:
+```py
+ext_modules=cythonize([
+    Extension(
+        "srctools._tokenizer",
+        sources=["srctools/_tokenizer.pyx"],
+        # extra_compile_args=['/FAs'],  # MS ASM dump
+    ),
+    Extension(
+        "srctools._cy_vtf_readwrite",
+        sources=["srctools/_cy_vtf_readwrite.pyx"],
+        # extra_compile_args=['/FAs'],  # MS ASM dump
+    ),
+]),
+```
 ***
 
 ### compile the postcompiler
