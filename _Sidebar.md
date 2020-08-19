@@ -10,4 +10,4 @@
 * Other
     * [[Issue Posting Rules|Issue Posting Rules]]
     * [[Updating BEEMod|Updating BEEMod]]
-    * [[Developers and Contributors|Developers and Contributors]]
+  
