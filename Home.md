@@ -10,3 +10,4 @@ Tutorials
 
 - [[How to Install BEE2.4]]
 - [[Use BEE2.4 with Aperture Tag|Aperture Tag]]
+- [[How to Edit BEE2 Maps in Hammer|How to Edit BEE2 Maps in Hammer]]
