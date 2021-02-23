@@ -34,21 +34,24 @@ If you installed Visual Studio, you can run this directly to install srctools:
 
 If you did not install Visual Studio, you will have to make a slight modification to setup.py
 
-Remove lines 35-46 of setup.py (the ext_modules section)
+Remove lines 5-13 of setup.py
 > Remove the following lines:
 ```py
-ext_modules=cythonize([
-    Extension(
-        "srctools._tokenizer",
-        sources=["srctools/_tokenizer.pyx"],
-        # extra_compile_args=['/FAs'],  # MS ASM dump
-    ),
-    Extension(
-        "srctools._cy_vtf_readwrite",
-        sources=["srctools/_cy_vtf_readwrite.pyx"],
-        # extra_compile_args=['/FAs'],  # MS ASM dump
-    ),
-]),
+try:
+    from Cython.Build import cythonize
+    c_ext = cpp_ext = '.pyx'
+except ImportError:
+    print('Cython not installed, not compiling Cython modules.')
+    c_ext = '.c'
+    cpp_ext = '.cpp'
+    def cythonize(mod):
+        return mod
+```
+And replace them with this:
+```py
+def cythonize(m):
+    return []
+c_ext = cpp_ext = ''
 ```
 ***
 
