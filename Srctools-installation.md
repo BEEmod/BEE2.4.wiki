@@ -51,7 +51,7 @@ And replace them with this:
 ```py
 def cythonize(m):
     return []
-c_ext = cpp_ext = ''
+cy_ext = cpp_ext = ''
 ```
 ***
 
