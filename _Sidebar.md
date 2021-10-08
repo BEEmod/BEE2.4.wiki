@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Contributing Guidelines|https://github.com/BEEmod/.github/blob/master/contributing.md]]
 * Games
     * [[Aperture Tag]]
     * [[Portal 2]]
@@ -8,6 +9,5 @@
     * [[Srctools Installation|Srctools installation]]
     * [[(NOT RECOMMENDED) How to Edit BEE2 Maps in Hammer|(NOT RECOMMENDED) How to Edit BEE2 Maps in Hammer]]
 * Other
-    * [[Issue Posting Rules|Issue Posting Rules]]
     * [[Updating BEEMod|Updating BEEMod]]
   
