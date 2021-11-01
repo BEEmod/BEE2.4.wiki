@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Contributing Guidelines|https://github.com/BEEmod/.github/blob/master/contributing.md]]
+* [[Frequently Asked Questions|https://github.com/BEEmod/BEE2.4/blob/master/FAQ.md]]
 * Games
     * [[Aperture Tag]]
     * [[Portal 2]]
