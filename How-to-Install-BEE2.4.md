@@ -4,7 +4,7 @@ Official install instructions can be found [here](https://github.com/BenVlodgi/B
 
 ## Windows
 
-1. Download the program [here](https://github.com/BEEmod/BEE2.4/releases), and the packages [here](https://github.com/BEEmod/BEE2-items/releases). The latest release is closest to the top; that is Version 4.35.1 as of writing. Also make sure that you download the Windows version.
+1. Download the program [here](https://github.com/BEEmod/BEE2.4/releases), and the packages [here](https://github.com/BEEmod/BEE2-items/releases). The latest release is closest to the top; that is Version 4.41.0 as of writing. Also make sure that you download the Windows version.
 2. Right-click on the `BEE2.4_(version)_win.zip` file and choose *Extract All*. Choose Next in the dialog box that appears. You can also use a program like 7-Zip to extract the files.
 3. Double-click on the extracted folder (*not* the zip).
 4. Right-click on the `BEE2_(version)_packages.zip` file and choose *Extract All*. Choose Next in the dialog box that appears. You can also use a program like 7-Zip to extract the files.
