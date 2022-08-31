@@ -6,6 +6,8 @@ Welcome to the BEE2.4 wiki! BEE2.4 is a Portal 2 tool which allows you to change
 
 BEE2.4 was created by BenVlodgi. See [Developers and Contributors](https://github.com/BEEmod/BEE2-items/wiki/Developers-and-Contributors) for a full list of developers and contributors.
 
+Have a question about BEE2.4? Check the [FAQ](https://github.com/BEEmod/.github/blob/master/FAQ.md), or ask on [Discord](https://discord.gg/hnGFJrz).
+
 Tutorials
 
 - [[How to Install BEE2.4]]
