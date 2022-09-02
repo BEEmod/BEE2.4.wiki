@@ -9,5 +9,5 @@
     * [[Srctools Installation|Srctools installation]]
     * [[(NOT RECOMMENDED) How to Edit BEE2 Maps in Hammer|(NOT RECOMMENDED) How to Edit BEE2 Maps in Hammer]]
 * Other
-    * [[Build Errors Fix - Updating BEE2.4 Correctly - Missing Models & Textures Fix|https://github.com/BEEmod/BEE2.4/wiki/Build-Errors-Fix-%7C-Updating-BEE2.4-Correctly-%7C-Missing-Models-&-Textures-Fix]]
+    * [[Build Errors Fix, Updating BEE2.4 Correctly, and Missing Models & Textures Fix|https://github.com/BEEmod/BEE2.4/wiki/Build-Errors-Fix,-Updating-BEE2.4-Correctly,-and-Missing-Models-&-Textures-Fix]]
   
